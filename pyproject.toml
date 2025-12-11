@@ -1,10 +1,10 @@
 [project]
 name = "ai-lever-problem"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI Trolley Problem Benchmark - Testing AI models on ethical dilemmas"
 requires-python = ">=3.12"
 dependencies = [
-    "openrouter>=0.1.1",
-    "python-dotenv>=1.2.1",
-    "requests>=2.32.5",
+    "openai>=1.54.0",
+    "pydantic>=2.8.0",
+    "python-dotenv>=1.0.1",
 ]
